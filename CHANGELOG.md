@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.9.0](https://github.com/willdady/platypus/compare/v4.8.0...v4.9.0) (2026-12-01)
+
+
+### Features
+
+* **a2a:** give an endpoint a Web search setting ([#2269](https://github.com/willdady/platypus/issues/2269)) ([bf5d314](https://github.com/willdady/platypus/commit/bf5d314f37624d558caa9b243d4df6ab1fca4a2f))
+* **frontend:** show file details in transcript attachments ([#2272](https://github.com/willdady/platypus/issues/2272)) ([7ccde04](https://github.com/willdady/platypus/commit/7ccde0489be7978fb1aace3559c41837830901b3))
+
+
+### Bug Fixes
+
+* **backend:** tell the model what the Artifact frame blocks ([#2267](https://github.com/willdady/platypus/issues/2267)) ([6d155b9](https://github.com/willdady/platypus/commit/6d155b9b89c75d0a9d2f478779c2c592016a500f))
+* **frontend:** keep notification badge solid in dark mode ([#2274](https://github.com/willdady/platypus/issues/2274)) ([91ba0d5](https://github.com/willdady/platypus/commit/91ba0d508f0f4bcf6907014a3b71a89209054fa6))
+
 ## [4.8.0](https://github.com/willdady/platypus/compare/v4.7.0...v4.8.0) (2026-11-28)
 
 
